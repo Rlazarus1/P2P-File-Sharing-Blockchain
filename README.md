@@ -61,3 +61,7 @@ python cli.py connect http://127.0.0.1:5001
 | POST | `/api/files/upload` | Upload a file |
 | GET | `/api/peers` | Known peers |
 | POST | `/api/peers/register` | Register a peer |
+
+## License
+
+MIT, see [LICENSE](LICENSE).
